@@ -1,5 +1,7 @@
 # D&D Character Creator
 
+> **Coming back to this project?** Start with [`docs/RESUME.md`](docs/RESUME.md): how to get it running again, where things stand and what is open.
+
 A web app that builds D&D 5e (2014 SRD) characters and exports them as YAML,
 Markdown or PDF. The UI, the engine's messages and the Markdown/PDF exports come in Bulgarian and English
 (Bulgarian is the default); see "Languages and names" below.
